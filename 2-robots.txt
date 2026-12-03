@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laabora.github.io/zad-almuslim/sitemap.xml
